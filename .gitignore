@@ -10,3 +10,6 @@ Thumbs.db
 icon16.jpg
 icon48.jpg
 icon128.jpg
+
+# Internal documents (plans, marketing)
+.internal/
