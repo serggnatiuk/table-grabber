@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "TableGrabber: Copy HTML Tables to MD or CSV",
+  "description": "Right-click any HTML table to copy it as clean Markdown or CSV. Perfect for Notion, Obsidian, Slack, Google Sheets & Excel.",
+  "version": "1.0.0",
+  "homepage_url": "https://github.com/serggnatiuk/table-grabber",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    },
+    "default_title": "TableGrabber"
+  },
+  "permissions": [
+    "contextMenus",
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "copy-as-markdown": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+M",
+        "mac": "Command+Shift+M"
+      },
+      "description": "Copy nearest table as Markdown"
+    },
+    "copy-as-csv": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Comma",
+        "mac": "Command+Shift+Comma"
+      },
+      "description": "Copy nearest table as CSV"
+    }
+  }
+}
